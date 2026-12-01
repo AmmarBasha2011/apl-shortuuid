@@ -1,0 +1,20 @@
+{
+  "name": "shortuuid",
+  "package": "shortuuid",
+  "version": "1.0.0",
+  "title": "مكتبة shortuuid — معرفات قصيرة للغة APL",
+  "description": "معرفات قصيرة. كلمات عربية للغة APL تلف حزمة shortuuid.",
+  "entry": "shortuuid_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "shortuuid"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "shortuuid"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-shortuuid"
+}
