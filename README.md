@@ -1,3 +1,5 @@
+Last updated: 2026-12-01
+
 # مكتبة shortuuid للغة APL
 
 معرفات قصيرة. كلمات عربية للغة APL تلف حزمة Python الحقيقية `shortuuid`.
